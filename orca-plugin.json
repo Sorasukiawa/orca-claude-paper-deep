@@ -3,7 +3,7 @@
   "manifestVersion": 2,
   "id": "claude-paper-deep",
   "name": "Claude Paper Deep",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Deeper warm-charcoal dark variants (B1 Soft Deep & B2 Charcoal Deep) derived from MIT-licensed Claude Paper, with matching terminal themes and SIL OFL Figtree & Newsreader fonts. Pure data plugin with zero code execution.",
   "engines": {
     "orca": ">=1.4.255"

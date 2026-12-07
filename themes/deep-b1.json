@@ -74,7 +74,13 @@
     "--chat-inline-code-foreground": "#E8E5DF",
     "--chat-code-block": "#242320",
     "--chat-selection": "#354A5F",
-    "--chat-selection-foreground": "#EDEBE6"
+    "--chat-selection-foreground": "#EDEBE6",
+    "--floating-border": "#393834",
+    "--menu-separator": "#2D2C29",
+    "--worktree-sidebar-section-divider": "#262522",
+    "--chat-inline-code-border": "#3C3A36",
+    "--editor-selection": "#354A5F",
+    "--theme-accent-foreground": "#1A1715"
   },
   "tokenColors": [
     {
