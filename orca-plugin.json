@@ -1,0 +1,82 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "id": "claude-paper-deep",
+  "name": "Claude Paper Deep",
+  "version": "1.0.0",
+  "description": "Deeper warm-charcoal dark variants (B1 Soft Deep & B2 Charcoal Deep) derived from MIT-licensed Claude Paper, with matching terminal themes and SIL OFL Figtree & Newsreader fonts. Pure data plugin with zero code execution.",
+  "engines": {
+    "orca": ">=1.4.255"
+  },
+  "execution": "data",
+  "license": "MIT",
+  "author": {
+    "name": "Sora",
+    "url": "https://github.com/Sorasukiawa"
+  },
+  "repository": "https://github.com/Sorasukiawa/orca-claude-paper-deep",
+  "homepage": "https://github.com/Sorasukiawa/orca-claude-paper-deep",
+  "icon": "assets/icon.png",
+  "cover": {
+    "path": "assets/cover.png",
+    "alt": "Claude Paper Deep: B1 Soft Deep and B2 Charcoal Deep warm-charcoal themes for Orca with terracotta accents and editorial typography"
+  },
+  "screenshots": [
+    {
+      "path": "assets/b1-b2-compare.png",
+      "alt": "Side-by-side comparison of Claude Paper Deep B1 (#1E1D1B) and B2 (#161513) dark surfaces, terminal palettes, and bundled Figtree and Newsreader fonts",
+      "caption": "B1 微深暖夜 vs B2 深炭暖夜 · 配色与字体对照 / B1 vs B2 Palette & Typography",
+      "theme": "dark"
+    }
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "id": "claude-paper-deep-b1",
+        "title": "Claude Paper · 微深暖夜 (B1)",
+        "path": "themes/deep-b1.json"
+      },
+      {
+        "id": "claude-paper-deep-b2",
+        "title": "Claude Paper · 深炭暖夜 (B2)",
+        "path": "themes/deep-b2.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "claude-paper-deep-terminal-b1",
+        "title": "Claude Paper · 微深暖夜 (B1)",
+        "path": "themes/terminal-deep-b1.json"
+      },
+      {
+        "id": "claude-paper-deep-terminal-b2",
+        "title": "Claude Paper · 深炭暖夜 (B2)",
+        "path": "themes/terminal-deep-b2.json"
+      }
+    ],
+    "fonts": [
+      {
+        "family": "Figtree",
+        "faces": [
+          { "path": "fonts/figtree/figtree-latin-400-normal.woff2", "weight": "400", "style": "normal" },
+          { "path": "fonts/figtree/figtree-latin-400-italic.woff2", "weight": "400", "style": "italic" },
+          { "path": "fonts/figtree/figtree-latin-500-normal.woff2", "weight": "500", "style": "normal" },
+          { "path": "fonts/figtree/figtree-latin-600-normal.woff2", "weight": "600", "style": "normal" },
+          { "path": "fonts/figtree/figtree-latin-700-normal.woff2", "weight": "700", "style": "normal" },
+          { "path": "fonts/figtree/figtree-latin-700-italic.woff2", "weight": "700", "style": "italic" }
+        ]
+      },
+      {
+        "family": "Newsreader",
+        "faces": [
+          { "path": "fonts/newsreader/newsreader-latin-400-normal.woff2", "weight": "400", "style": "normal" },
+          { "path": "fonts/newsreader/newsreader-latin-400-italic.woff2", "weight": "400", "style": "italic" },
+          { "path": "fonts/newsreader/newsreader-latin-500-normal.woff2", "weight": "500", "style": "normal" },
+          { "path": "fonts/newsreader/newsreader-latin-600-normal.woff2", "weight": "600", "style": "normal" },
+          { "path": "fonts/newsreader/newsreader-latin-700-normal.woff2", "weight": "700", "style": "normal" },
+          { "path": "fonts/newsreader/newsreader-latin-700-italic.woff2", "weight": "700", "style": "italic" }
+        ]
+      }
+    ]
+  }
+}
